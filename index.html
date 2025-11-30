@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My portfolio</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <header id="hero">
+      <video autoplay loop muted id="video-background">
+        <source src="video/mov_bbb.mp4" type="video/mp4" />
+      </video>
+
+      <nav class="navbar">
+        <span class="logo">My Portfolio</span>
+
+        <ul class="nav-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button
+          class="menu-toggle"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+          id="menu-button"
+        >
+          ☰
+        </button>
+      </nav>
+
+      <div class="hero-content">
+        <h1>Manita Dangal</h1>
+        <p>Frontend Developer & UI/UX Enthusiast</p>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p>
+        Hi! I’m Manita, a passionate and hardworking Computer Science student
+        with a strong interest in software development, web design, and
+        interactive 3D applications. I enjoy turning ideas into working digital
+        experiences, whether it's building websites, creating interactive scenes
+        in Unity, or exploring new technologies that challenge my creativity.
+        <br /><br />
+        I’ve developed skills in HTML, CSS, JavaScript, Python, and Unity, and I
+        constantly love learning more. I enjoy problem-solving, designing simple
+        and clean user interfaces, and developing projects that are both useful
+        and enjoyable to use.
+        <br /><br />
+        My goal is to grow as a developer, build innovative applications, and
+        continue improving my skills every day. I’m curious, motivated, and
+        excited about creating technology that makes a real difference.
+      </p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="skills-container">
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">React</div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <p>
+        Here are some of my recent projects where I explore web development and
+        interactive 3D applications.
+      </p>
+
+      <div class="projects-grid">
+        <div class="project-card">
+          <img src="images/Screenshot 2025-05-17 155126.png" alt="Project 1" />
+          <h3>Interactive 3D application</h3>
+        </div>
+
+        <div class="project-card">
+          <img src="images/Screenshot 2025-08-11 222825.png" alt="Project 2" />
+          <h3>Web Development</h3>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact me</h2>
+      <form class="contact-form">
+        <label>Name :</label>
+        <input type="text" id="name" placeholder="Enter your name" required />
+        <label>Email :</label>
+        <input
+          type="email"
+          id="email"
+          placeholder="Enter your email address"
+          required
+        />
+        <label>Message :</label>
+        <textarea id="message" rows="4" cols="40" required></textarea>
+        <button type="submit">Send</button>
+      </form>
+
+      <div id="form-message"></div>
+    </section>
+
+    <footer>
+      <div class="footer-left">
+        <span>Connect with me:</span>
+        <a href="https://github.com/Manita3210" target="_blank">GitHub</a>
+      </div>
+      <div class="footer-right">&copy; 2025 Manita Dangal | Designed by Me</div>
+    </footer>
+
+    <script src="javascript/script.js"></script>
+  </body>
+</html>
